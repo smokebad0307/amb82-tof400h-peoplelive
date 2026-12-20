@@ -1,0 +1,9 @@
+.build/
+__pycache__/
+*.pyc
+WiFiConfig.h
+fix/
+/output/
+.env
+*.bin
+*.elf

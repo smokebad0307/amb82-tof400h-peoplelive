@@ -1,0 +1,3 @@
+#pragma once
+char wifiName[] = "YOUR_WIFI_NAME";
+char wifiPassword[] = "YOUR_WIFI_PASSWORD";
